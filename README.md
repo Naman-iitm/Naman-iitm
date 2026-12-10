@@ -35,8 +35,10 @@
 ## About Me
 
 ```text
-• Research Apprentice     → University of Cambridge JBS | Department of Business & Marketing.
+• Research Assistant      → University of Cambridge JBS | Department of Business & Marketing.
 • Research Assistant      → University of Illinois Urbana-Campaign | Department of Computer Science
+• Research Intern         → Indian Institute of Technology, Mandi | Department of Civil & Environmental Engg.
+• Research Intern         → National Institute of Technology, Warangal | Department of Computer Science & Engg.
 • Former Research Intern  → National Institute of Technology, Tiruchipalli | Department of Computer Science & Engg.
 • Former Research Intern  → Indian Institute of Technology, Ropar | Department of Computer Science & Engg.
 • Former Research Intern  → Jamia Hamdard | Department of Computer Science & Engg.
