@@ -1,6 +1,11 @@
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1500&color=FFC800&center=true&vCenter=true&multiline=false&width=900&height=60&lines=Hey+%F0%9F%91%8B+I'm+Naman+Jha%2C+AI+Researcher&duration=4000" alt="Typing SVG" />
 </h1>
+<div align="center">
+
+<img width="100%" src="https://github.com/halfrost/halfrost/blob/master/icons/header_2.png" alt="Decorative profile header" />
+
+</div>
 
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=AAAAAA&center=true&vCenter=true&multiline=false&width=900&height=40&lines=University+of+Cambridge+JBS+%7C+University+of+Illinois+%7C+NIT+Trichy" alt="Typing SVG" />
